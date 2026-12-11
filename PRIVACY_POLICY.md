@@ -7,7 +7,7 @@
 
 ## Version française
 
-**Dernière mise à jour :** 27 novembre 2026
+**Dernière mise à jour :** 11 décembre 2026
 
 ### 1. Identité du responsable de traitement
 
@@ -90,6 +90,10 @@ L'application intègre les services tiers suivants, qui peuvent collecter des do
 
 Si vous nous écrivez depuis l'application, le message pré-rempli contient la version de l'app, le numéro de build et la version d'iOS, pour nous aider à traiter votre demande. Votre adresse e-mail et votre message ne servent qu'à vous répondre.
 
+#### 3.4 Inscription à l'annonce LogWings (facultative)
+
+Si vous saisissez votre adresse e-mail dans le formulaire LogWings, elle est transmise à Google Forms (Google LLC, États-Unis) et conservée dans un document accessible au seul développeur. Base légale : votre consentement. Elle ne sert qu'à vous prévenir de la bêta et de la sortie de LogWings. Vous pouvez demander sa suppression à tout moment (voir Contact).
+
 ---
 
 ### 4. Suivi publicitaire (App Tracking Transparency)
@@ -160,7 +164,7 @@ Toute modification sera signalée par une mise à jour de la date en haut de ce 
 
 ## English Version {#english-version}
 
-**Last updated:** November 27, 2026
+**Last updated:** December 11, 2026
 
 ### 1. Data Controller
 
@@ -242,6 +246,10 @@ The app integrates the following third-party services, which may collect data un
 #### 3.3 Email contact
 
 If you write to us from the app, the pre-filled message contains the app version, build number and iOS version, to help us handle your request. Your email address and message are only used to reply to you.
+
+#### 3.4 LogWings announcement sign-up (optional)
+
+If you enter your email address in the LogWings form, it is sent to Google Forms (Google LLC, United States) and stored in a document only the developer can access. Legal basis: your consent. It is only used to tell you about the LogWings beta and release. You can ask for its deletion at any time (see Contact).
 
 ---
 
