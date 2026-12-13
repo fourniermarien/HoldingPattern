@@ -7,7 +7,7 @@
 
 ## Version française
 
-**Dernière mise à jour :** 11 décembre 2026
+**Dernière mise à jour :** 13 décembre 2026
 
 ### 1. Identité du responsable de traitement
 
@@ -35,7 +35,7 @@ IFR Trainer est un outil pédagogique destiné aux pilotes en formation IFR (Ins
 | Date d'acceptation de l'avertissement | Date seule | Votre appareil | Jusqu'à désinstallation |
 | Vos choix de consentement (chaîne TCF écrite par Google UMP) | Choix par finalité | Votre appareil | Jusqu'à modification ou désinstallation |
 | Préférences (langue, rappel quotidien) | Non liée à votre identité | Votre appareil | Jusqu'à désinstallation |
-| Statut d'achat (IFR Trainer Pro) | Géré par Apple via StoreKit 2 | Appareil et serveurs Apple | Géré par Apple |
+| Statut d'achat (IFR Trainer Pro, abonnement au plan de révision) | Géré par Apple via StoreKit 2 | Appareil et serveurs Apple | Géré par Apple |
 
 Aucune de ces données n'est transmise à nos serveurs. Nous n'exploitons pas de serveur propre.
 
@@ -48,8 +48,8 @@ L'application intègre les services tiers suivants, qui peuvent collecter des do
 **Firebase Analytics (Google LLC) — mesure d'audience, uniquement avec votre accord**
 - **Collecte désactivée par défaut.** Dans l'Espace économique européen, au Royaume-Uni et en Suisse, Firebase Analytics n'est activé que si vous consentez aux finalités de mesure dans le formulaire de consentement (finalités TCF 1 « stocker et/ou accéder à des informations » et 8 « mesurer la performance du contenu »). Les événements produits avant votre choix restent en mémoire sur l'appareil : ils sont envoyés si vous acceptez et effacés si vous refusez. Si vous retirez votre consentement, la collecte s'arrête.
 - Hors de ces pays, lorsque aucun consentement n'est requis, la mesure d'audience est active.
-- Événements d'usage : sessions, exercices complétés, résultats d'examen, affichages de l'offre Pro, achats, affichage et chargement des publicités, état du consentement.
-- Propriétés : statut gratuit ou Pro, mois d'installation, langue, version de l'app.
+- Événements d'usage : sessions, exercices complétés, résultats d'examen, affichages de l'offre Pro et de l'annonce du plan de révision, achats et offre choisie, affichage et chargement des publicités, état du consentement.
+- Propriétés : statut gratuit, abonné au plan ou Pro, mois d'installation, langue, version de l'app.
 - Ces données sont pseudonymes : elles sont associées à un identifiant d'instance généré par Firebase, mais pas à votre nom, à votre e-mail ni à votre position.
 - Rétention : 14 mois au maximum.
 - Politique Firebase : [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
@@ -125,7 +125,9 @@ Firebase (Analytics et Crashlytics), Google AdMob, Meta Audience Network et Unit
 
 ### 7. Données de paiement
 
-Toutes les transactions (achat IFR Trainer Pro, et restauration des anciennes offres) sont gérées exclusivement par Apple via StoreKit 2 et l'App Store. Nous n'avons jamais accès à vos informations de paiement.
+Toutes les transactions (achat IFR Trainer Pro, abonnement mensuel au plan de révision et restauration des anciennes offres) sont gérées exclusivement par Apple via StoreKit 2 et l'App Store. Nous n'avons jamais accès à vos informations de paiement.
+
+L'abonnement au plan de révision se renouvelle automatiquement chaque mois jusqu'à sa résiliation, possible à tout moment dans votre compte Apple ou dans l'app (**Mes achats → Gérer mon abonnement**). Il retire les publicités du plan de révision seulement : elles restent affichées dans le reste de l'app.
 
 ---
 
@@ -164,7 +166,7 @@ Toute modification sera signalée par une mise à jour de la date en haut de ce 
 
 ## English Version {#english-version}
 
-**Last updated:** December 11, 2026
+**Last updated:** December 13, 2026
 
 ### 1. Data Controller
 
@@ -192,7 +194,7 @@ IFR Trainer is an educational tool designed for IFR (Instrument Flight Rules) pi
 | Date you accepted the warning | Date only | Your device | Until uninstall |
 | Your consent choices (TCF string written by Google UMP) | Per-purpose choices | Your device | Until changed or uninstalled |
 | Preferences (language, daily reminder) | Not linked to your identity | Your device | Until uninstall |
-| Purchase status (IFR Trainer Pro) | Managed by Apple via StoreKit 2 | Device and Apple servers | Managed by Apple |
+| Purchase status (IFR Trainer Pro, study plan subscription) | Managed by Apple via StoreKit 2 | Device and Apple servers | Managed by Apple |
 
 None of this data is transmitted to our servers. We do not operate any servers.
 
@@ -205,8 +207,8 @@ The app integrates the following third-party services, which may collect data un
 **Firebase Analytics (Google LLC) — audience measurement, only with your consent**
 - **Collection is off by default.** In the European Economic Area, the United Kingdom and Switzerland, Firebase Analytics is only turned on if you consent to the measurement purposes in the consent form (TCF purposes 1 "store and/or access information on a device" and 8 "measure content performance"). Events produced before your choice are kept in memory on the device: they are sent if you accept and deleted if you decline. If you withdraw your consent, collection stops.
 - Outside these countries, where no consent is required, audience measurement is active.
-- Usage events: sessions, completed exercises, exam results, Pro offer views, purchases, ad display and loading, consent status.
-- Properties: free or Pro status, install month, language, app version.
+- Usage events: sessions, completed exercises, exam results, Pro offer and study plan announcement views, purchases and offer chosen, ad display and loading, consent status.
+- Properties: free, plan subscriber or Pro status, install month, language, app version.
 - This data is pseudonymous: it is associated with an instance identifier generated by Firebase, but not with your name, email or location.
 - Retention: 14 months at most.
 - Firebase Privacy: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
@@ -282,7 +284,9 @@ Firebase (Analytics and Crashlytics), Google AdMob, Meta Audience Network and Un
 
 ### 7. Payment Data
 
-All transactions (IFR Trainer Pro purchase, and restoring former offers) are handled exclusively by Apple via StoreKit 2 and the App Store. We never have access to your payment information.
+All transactions (IFR Trainer Pro purchase, monthly study plan subscription, and restoring former offers) are handled exclusively by Apple via StoreKit 2 and the App Store. We never have access to your payment information.
+
+The study plan subscription renews automatically every month until cancelled, at any time in your Apple account or in the app (**My purchases → Manage my subscription**). It removes ads from the study plan only: ads remain in the rest of the app.
 
 ---
 
