@@ -7,11 +7,12 @@
 
 ## Version française
 
-**Dernière mise à jour :** 13 décembre 2026
+**Dernière mise à jour :** 14 décembre 2026
 
 ### 1. Identité du responsable de traitement
 
-Cette application est développée et publiée par un développeur indépendant.
+Cette application est développée et publiée par **Marien Fournier**, développeur indépendant, responsable du traitement.
+Adresse : 790 rue Abbé François Casta, 20000 Ajaccio, France.
 Pour toute question relative à la confidentialité :
 📧 **marienfournier11@icloud.com**
 
@@ -45,17 +46,17 @@ Le PDF de résultats d'examen est créé sur votre appareil et n'est partagé qu
 
 L'application intègre les services tiers suivants, qui peuvent collecter des données selon leurs propres politiques.
 
-**Firebase Analytics (Google LLC) — mesure d'audience, uniquement avec votre accord**
-- **Collecte désactivée par défaut.** Dans l'Espace économique européen, au Royaume-Uni et en Suisse, Firebase Analytics n'est activé que si vous consentez aux finalités de mesure dans le formulaire de consentement (finalités TCF 1 « stocker et/ou accéder à des informations » et 8 « mesurer la performance du contenu »). Les événements produits avant votre choix restent en mémoire sur l'appareil : ils sont envoyés si vous acceptez et effacés si vous refusez. Si vous retirez votre consentement, la collecte s'arrête.
-- Hors de ces pays, lorsque aucun consentement n'est requis, la mesure d'audience est active.
-- Événements d'usage : sessions, exercices complétés, résultats d'examen, affichages de l'offre Pro et de l'annonce du plan de révision, achats et offre choisie, affichage et chargement des publicités, état du consentement.
-- Propriétés : statut gratuit, abonné au plan ou Pro, mois d'installation, langue, version de l'app.
+**Firebase Analytics (Google LLC) — mesure d'audience**
+- **Désactivée jusqu'à votre choix dans l'EEE, au Royaume-Uni et en Suisse.** Dans l'Espace économique européen, au Royaume-Uni et en Suisse, Firebase Analytics n'est activé que si vous consentez aux finalités de mesure dans le formulaire de consentement (finalités TCF 1 « stocker et/ou accéder à des informations » et 8 « mesurer la performance du contenu »). Les événements produits avant votre choix restent en mémoire sur l'appareil : ils sont envoyés si vous acceptez et effacés si vous refusez. Si vous retirez votre consentement, la collecte s'arrête.
+- **Hors de ces pays, la mesure d'audience est active par défaut** : le formulaire de consentement n'y est pas affiché.
+- Événements d'usage : sessions, écrans et modes utilisés, exercices (réponses justes ou fausses, temps de réponse, séries, réussite des vols simulés), examens et partage de leurs résultats, création et séances du plan de révision, affichages de l'offre Pro et de l'annonce du plan, achats, restaurations et offre choisie, demande, chargement et affichage des publicités, état du consentement et de l'autorisation de suivi, changement de langue, réponses à la demande d'avis, ouverture de la page LogWings et réponse oui ou non (sans votre adresse e-mail).
+- Propriétés : statut gratuit, abonné au plan ou Pro, détention d'une ancienne offre, mois d'installation, langue, version de l'app, obligation ou non d'afficher les options de confidentialité.
 - Ces données sont pseudonymes : elles sont associées à un identifiant d'instance généré par Firebase, mais pas à votre nom, à votre e-mail ni à votre position.
 - Rétention : 14 mois au maximum.
 - Politique Firebase : [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 
-**Firebase Crashlytics (Google LLC) — rapports de plantage, uniquement avec votre accord**
-- Activé dans les mêmes conditions que Firebase Analytics (désactivé par défaut, activé seulement avec votre accord aux finalités de mesure, ou hors EEE / Royaume-Uni / Suisse).
+**Firebase Crashlytics (Google LLC) — rapports de plantage**
+- Activé dans les mêmes conditions que Firebase Analytics (dans l'EEE, au Royaume-Uni et en Suisse : seulement si vous acceptez les finalités de mesure ; ailleurs : actif par défaut).
 - Données : trace technique du plantage, modèle d'appareil, version d'iOS et de l'app, identifiant d'installation Crashlytics.
 - Rétention : 90 jours.
 
@@ -88,11 +89,23 @@ L'application intègre les services tiers suivants, qui peuvent collecter des do
 
 #### 3.3 Contact par e-mail
 
-Si vous nous écrivez depuis l'application, le message pré-rempli contient la version de l'app, le numéro de build et la version d'iOS, pour nous aider à traiter votre demande. Votre adresse e-mail et votre message ne servent qu'à vous répondre.
+Si vous nous écrivez depuis l'application, le message pré-rempli contient la version de l'app, le numéro de build et la version d'iOS, pour nous aider à traiter votre demande. Votre adresse e-mail et votre message ne servent qu'à vous répondre. Ils sont conservés 3 ans après notre dernier échange ou, en cas de réclamation, jusqu'à la fin des délais de prescription (5 ans).
 
 #### 3.4 Inscription à l'annonce LogWings (facultative)
 
-Si vous saisissez votre adresse e-mail dans le formulaire LogWings, elle est transmise à Google Forms (Google LLC, États-Unis) et conservée dans un document accessible au seul développeur. Base légale : votre consentement. Elle ne sert qu'à vous prévenir de la bêta et de la sortie de LogWings. Vous pouvez demander sa suppression à tout moment (voir Contact).
+Si vous saisissez votre adresse e-mail dans le formulaire LogWings, elle est transmise à Google Forms (Google LLC, États-Unis) et conservée dans un document accessible au seul développeur. Base légale : votre consentement. Elle ne sert qu'à vous prévenir de la bêta et de la sortie de LogWings. Elle est supprimée après l'annonce de la sortie, ou dès que vous le demandez (voir Contact).
+
+#### 3.5 Bases légales (art. 6 du RGPD)
+
+| Traitement | Base légale |
+|------------|-------------|
+| Entraînement, examens, rappels, plan de révision, achats et restauration | Exécution du contrat |
+| Mesure d'audience et rapports de plantage dans l'EEE, au Royaume-Uni et en Suisse | Consentement |
+| Mesure d'audience et rapports de plantage dans les autres pays | Intérêt légitime à corriger et améliorer l'application |
+| Publicité personnalisée dans l'EEE, au Royaume-Uni et en Suisse | Consentement |
+| Publicité limitée ou non personnalisée, et publicité dans les autres pays | Intérêt légitime à financer la version gratuite (l'IDFA n'est utilisé qu'avec votre autorisation ATT) |
+| Réponse à vos messages | Intérêt légitime à vous répondre |
+| Annonce LogWings | Consentement |
 
 ---
 
@@ -101,22 +114,24 @@ Si vous saisissez votre adresse e-mail dans le formulaire LogWings, elle est tra
 Dans la version gratuite, après le formulaire de consentement, l'application vous demande votre autorisation avant tout suivi publicitaire via la fenêtre système App Tracking Transparency (ATT). Nous ne vendons pas vos données contre de l'argent.
 
 - **Si vous autorisez** : votre identifiant publicitaire (IDFA) peut être utilisé par Google AdMob, Meta Audience Network et Unity Ads pour personnaliser les publicités et mesurer les conversions, dans la limite des choix faits dans le formulaire de consentement.
-- **Si vous refusez** : l'IDFA n'est pas accessible et aucun suivi entre applications n'est effectué. Les publicités affichées sont non personnalisées.
+- **Si vous refusez** : l'IDFA n'est pas accessible et nous n'autorisons aucun suivi entre applications. Dans l'EEE, au Royaume-Uni et en Suisse, la personnalisation dépend en plus de votre choix dans le formulaire de consentement ; dans les autres pays, les publicités peuvent encore être adaptées à partir de données qui n'utilisent pas l'IDFA.
 - Vous pouvez modifier ce choix à tout moment dans **Réglages iOS → Confidentialité et sécurité → Suivi**.
 
 ---
 
 ### 5. Gestion du consentement (RGPD)
 
-Au premier lancement, un formulaire de consentement (conforme TCF v2.2) est présenté aux utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse. Il porte sur la publicité et sur la mesure d'audience.
+Au premier lancement, un formulaire de consentement (conforme TCF v2.2) est présenté aux utilisateurs de l'Espace économique européen, du Royaume-Uni et de la Suisse. Il porte sur la publicité, la mesure d'audience et les rapports de plantage.
 
-Vous pouvez modifier ou retirer vos choix à tout moment dans l'application : **Réglages → Préférences pub** (version gratuite) ou **Réglages → Options de confidentialité** (version Pro). Le retrait prend effet immédiatement.
+Dans les autres pays, ce formulaire n'est pas affiché : la mesure d'audience et les rapports de plantage sont actifs par défaut et la publicité peut être personnalisée. Dans certains États américains, un message vous permet de vous opposer à la vente ou au partage de vos données à des fins publicitaires.
+
+Vous pouvez modifier ou retirer vos choix à tout moment dans l'application : **Réglages → Préférences pub** (version gratuite) ou **Réglages → Options de confidentialité** (version Pro), là où la réglementation l'exige. Le retrait prend effet immédiatement.
 
 ---
 
 ### 6. Transferts internationaux de données
 
-Firebase (Analytics et Crashlytics), Google AdMob, Meta Audience Network et Unity Ads sont des services dont les serveurs sont situés notamment aux États-Unis (Google LLC, Meta Platforms, Inc. et Unity Technologies, Inc.). Ces transferts sont encadrés par les Clauses Contractuelles Types (CCT) approuvées par la Commission européenne.
+Firebase (Analytics et Crashlytics), Google AdMob, Meta Audience Network et Unity Ads sont des services dont les serveurs sont situés notamment aux États-Unis (Google LLC, Meta Platforms, Inc. et Unity Technologies, Inc.). Ces transferts sont encadrés par la décision d'adéquation *EU-U.S. Data Privacy Framework* lorsque le partenaire est certifié, sinon par les Clauses Contractuelles Types (CCT) approuvées par la Commission européenne.
 - Cadre de confidentialité Google : [https://policies.google.com/privacy/frameworks](https://policies.google.com/privacy/frameworks)
 - Cadre de confidentialité Meta : [https://www.facebook.com/privacy/policy/](https://www.facebook.com/privacy/policy/)
 - Politique de confidentialité Unity : [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
@@ -136,24 +151,28 @@ L'abonnement au plan de révision se renouvelle automatiquement chaque mois jusq
 Conformément au RGPD, vous disposez des droits suivants :
 
 - **Droit d'accès** : vos données locales sont consultables dans l'écran Statistiques de l'app.
+- **Droit de rectification** : pour corriger une donnée que vous nous avez transmise, écrivez-nous.
 - **Droit à l'effacement** : supprimez vos données d'entraînement depuis l'app (**Mes achats → Supprimer mes données**), ou supprimez l'application pour effacer toutes les données locales. Les données Firebase sont pseudonymes : nous ne disposons d'aucun moyen de les rattacher à votre personne ; retirer votre consentement arrête toute nouvelle collecte.
 - **Droit à la portabilité** : les données locales sont stockées sur votre appareil et vous appartiennent ; le PDF d'examen peut être exporté.
+- **Droit à la limitation** du traitement de vos données.
+- **Droit d'opposition** : vous pouvez à tout moment vous opposer, pour des raisons tenant à votre situation particulière, aux traitements fondés sur notre intérêt légitime (section 3.5).
 - **Droit de retirer votre consentement** (publicité et mesure d'audience) : à tout moment via **Réglages → Préférences pub** / **Options de confidentialité**, ou en refusant le suivi ATT dans les Réglages iOS.
+- **Directives après votre décès** : vous pouvez définir le sort de vos données après votre décès.
 - **Droit d'introduire une réclamation** auprès de la CNIL ([https://www.cnil.fr](https://www.cnil.fr)) ou de l'autorité de protection des données de votre pays.
 
-Pour exercer vos droits : 📧 **marienfournier11@icloud.com**
+Pour exercer vos droits : 📧 **marienfournier11@icloud.com**. Nous répondons dans un délai d'un mois.
 
 ---
 
 ### 9. Mineurs
 
-Cette application est destinée aux pilotes en formation IFR (adultes). Elle n'est pas destinée aux mineurs de moins de 13 ans. Aucune publicité comportementale n'est ciblée sur des mineurs.
+Cette application est destinée aux pilotes en formation IFR (adultes). Elle n'est pas destinée aux enfants de moins de 13 ans et ne demande pas votre âge. En France, si vous avez moins de 15 ans, votre consentement doit être donné avec celui d'un parent. Si vous pensez qu'un enfant nous a transmis des données, écrivez-nous : nous les supprimerons.
 
 ---
 
 ### 10. Modifications de cette politique
 
-Toute modification sera signalée par une mise à jour de la date en haut de ce document.
+Toute modification sera signalée par une mise à jour de la date en haut de ce document. Si une nouvelle finalité repose sur votre consentement, nous vous le demanderons avant.
 
 ---
 
@@ -166,11 +185,12 @@ Toute modification sera signalée par une mise à jour de la date en haut de ce 
 
 ## English Version {#english-version}
 
-**Last updated:** December 13, 2026
+**Last updated:** December 14, 2026
 
 ### 1. Data Controller
 
-This application is developed and published by an independent developer.
+This application is developed and published by **Marien Fournier**, independent developer and data controller.
+Address: 790 rue Abbé François Casta, 20000 Ajaccio, France.
 For any privacy-related question:
 📧 **marienfournier11@icloud.com**
 
@@ -204,17 +224,17 @@ The exam results PDF is created on your device and is only shared if you choose 
 
 The app integrates the following third-party services, which may collect data under their own policies.
 
-**Firebase Analytics (Google LLC) — audience measurement, only with your consent**
-- **Collection is off by default.** In the European Economic Area, the United Kingdom and Switzerland, Firebase Analytics is only turned on if you consent to the measurement purposes in the consent form (TCF purposes 1 "store and/or access information on a device" and 8 "measure content performance"). Events produced before your choice are kept in memory on the device: they are sent if you accept and deleted if you decline. If you withdraw your consent, collection stops.
-- Outside these countries, where no consent is required, audience measurement is active.
-- Usage events: sessions, completed exercises, exam results, Pro offer and study plan announcement views, purchases and offer chosen, ad display and loading, consent status.
-- Properties: free, plan subscriber or Pro status, install month, language, app version.
+**Firebase Analytics (Google LLC) — audience measurement**
+- **Off until you choose in the EEA, the United Kingdom and Switzerland.** In the European Economic Area, the United Kingdom and Switzerland, Firebase Analytics is only turned on if you consent to the measurement purposes in the consent form (TCF purposes 1 "store and/or access information on a device" and 8 "measure content performance"). Events produced before your choice are kept in memory on the device: they are sent if you accept and deleted if you decline. If you withdraw your consent, collection stops.
+- **Outside these countries, audience measurement is on by default**: the consent form is not shown there.
+- Usage events: sessions, screens and modes used, exercises (right or wrong answers, response times, streaks, success of simulated flights), exams and sharing of their results, study plan creation and sessions, Pro offer and study plan announcement views, purchases, restores and offer chosen, ad requests, loading and display, consent and tracking permission status, language change, answers to the review prompt, opening of the LogWings page and yes or no answer (without your email address).
+- Properties: free, plan subscriber or Pro status, holding a former offer, install month, language, app version, whether privacy options must be shown.
 - This data is pseudonymous: it is associated with an instance identifier generated by Firebase, but not with your name, email or location.
 - Retention: 14 months at most.
 - Firebase Privacy: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 
-**Firebase Crashlytics (Google LLC) — crash reports, only with your consent**
-- Turned on under the same conditions as Firebase Analytics (off by default, on only with your consent to the measurement purposes, or outside the EEA / UK / Switzerland).
+**Firebase Crashlytics (Google LLC) — crash reports**
+- Turned on under the same conditions as Firebase Analytics (in the EEA, the United Kingdom and Switzerland: only if you accept the measurement purposes; elsewhere: on by default).
 - Data: technical crash trace, device model, iOS and app version, Crashlytics installation identifier.
 - Retention: 90 days.
 
@@ -247,11 +267,23 @@ The app integrates the following third-party services, which may collect data un
 
 #### 3.3 Email contact
 
-If you write to us from the app, the pre-filled message contains the app version, build number and iOS version, to help us handle your request. Your email address and message are only used to reply to you.
+If you write to us from the app, the pre-filled message contains the app version, build number and iOS version, to help us handle your request. Your email address and message are only used to reply to you. They are kept for 3 years after our last exchange or, for a claim, until the limitation period ends (5 years).
 
 #### 3.4 LogWings announcement sign-up (optional)
 
-If you enter your email address in the LogWings form, it is sent to Google Forms (Google LLC, United States) and stored in a document only the developer can access. Legal basis: your consent. It is only used to tell you about the LogWings beta and release. You can ask for its deletion at any time (see Contact).
+If you enter your email address in the LogWings form, it is sent to Google Forms (Google LLC, United States) and stored in a document only the developer can access. Legal basis: your consent. It is only used to tell you about the LogWings beta and release. It is deleted after the release announcement, or as soon as you ask (see Contact).
+
+#### 3.5 Legal bases (GDPR Art. 6)
+
+| Processing | Legal basis |
+|------------|-------------|
+| Training, exams, reminders, study plan, purchases and restore | Performance of the contract |
+| Audience measurement and crash reports in the EEA, the United Kingdom and Switzerland | Consent |
+| Audience measurement and crash reports in other countries | Legitimate interest in fixing and improving the app |
+| Personalized ads in the EEA, the United Kingdom and Switzerland | Consent |
+| Limited or non-personalized ads, and ads in other countries | Legitimate interest in funding the free version (the IDFA is only used with your ATT permission) |
+| Replying to your messages | Legitimate interest in replying to you |
+| LogWings announcement | Consent |
 
 ---
 
@@ -260,22 +292,24 @@ If you enter your email address in the LogWings form, it is sent to Google Forms
 In the free version, after the consent form, the app requests your permission before any ad tracking via the system App Tracking Transparency (ATT) prompt. We do not sell your data for money.
 
 - **If you allow**: your advertising identifier (IDFA) may be used by Google AdMob, Meta Audience Network and Unity Ads to personalize ads and measure conversions, within the choices made in the consent form.
-- **If you decline**: the IDFA is not accessible and no cross-app tracking takes place. Ads shown are non-personalized.
+- **If you decline**: the IDFA is not accessible and we do not allow any cross-app tracking. In the EEA, the United Kingdom and Switzerland, personalization also depends on your choice in the consent form; in other countries, ads may still be tailored using data that does not rely on the IDFA.
 - You can change this at any time in **iOS Settings → Privacy & Security → Tracking**.
 
 ---
 
 ### 5. Consent Management (GDPR)
 
-On first launch, a consent form (TCF v2.2 compliant) is shown to users in the European Economic Area, the United Kingdom and Switzerland. It covers advertising and audience measurement.
+On first launch, a consent form (TCF v2.2 compliant) is shown to users in the European Economic Area, the United Kingdom and Switzerland. It covers advertising, audience measurement and crash reports.
 
-You can change or withdraw your choices at any time in the app: **Settings → Ad Preferences** (free version) or **Settings → Privacy Options** (Pro version). Withdrawal takes effect immediately.
+In other countries, this form is not shown: audience measurement and crash reports are on by default and ads may be personalized. In some US states, a message lets you opt out of the sale or sharing of your data for advertising.
+
+You can change or withdraw your choices at any time in the app: **Settings → Ad Preferences** (free version) or **Settings → Privacy Options** (Pro version), where regulations require it. Withdrawal takes effect immediately.
 
 ---
 
 ### 6. International Data Transfers
 
-Firebase (Analytics and Crashlytics), Google AdMob, Meta Audience Network and Unity Ads are services whose servers are located in particular in the United States (Google LLC, Meta Platforms, Inc. and Unity Technologies, Inc.). These transfers are governed by Standard Contractual Clauses (SCCs) approved by the European Commission.
+Firebase (Analytics and Crashlytics), Google AdMob, Meta Audience Network and Unity Ads are services whose servers are located in particular in the United States (Google LLC, Meta Platforms, Inc. and Unity Technologies, Inc.). These transfers are covered by the *EU-U.S. Data Privacy Framework* adequacy decision where the partner is certified, and otherwise by the Standard Contractual Clauses (SCCs) approved by the European Commission.
 - Google Privacy Framework: [https://policies.google.com/privacy/frameworks](https://policies.google.com/privacy/frameworks)
 - Meta Privacy Framework: [https://www.facebook.com/privacy/policy/](https://www.facebook.com/privacy/policy/)
 - Unity Privacy Policy: [https://unity.com/legal/game-player-and-app-user-privacy-policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
@@ -295,24 +329,28 @@ The study plan subscription renews automatically every month until cancelled, at
 Under GDPR, you have the following rights:
 
 - **Right of access**: your local data is visible in the app's Statistics screen.
+- **Right to rectification**: to correct data you sent us, write to us.
 - **Right to erasure**: delete your training data from within the app (**My purchases → Delete my data**), or delete the app to erase all local data. Firebase data is pseudonymous: we have no way to link it to you; withdrawing your consent stops any further collection.
 - **Right to data portability**: local data is stored on your device and belongs to you; the exam PDF can be exported.
+- **Right to restriction** of the processing of your data.
+- **Right to object**: you may object at any time, on grounds relating to your particular situation, to processing based on our legitimate interest (section 3.5).
 - **Right to withdraw consent** (advertising and audience measurement): at any time via **Settings → Ad Preferences** / **Privacy Options**, or by declining ATT tracking in iOS Settings.
+- **Instructions after your death**: you may set out what should happen to your data after your death.
 - **Right to lodge a complaint** with the CNIL ([https://www.cnil.fr](https://www.cnil.fr)) or the data protection authority of your country.
 
-To exercise your rights: 📧 **marienfournier11@icloud.com**
+To exercise your rights: 📧 **marienfournier11@icloud.com**. We reply within one month.
 
 ---
 
 ### 9. Children
 
-This app is intended for IFR pilot trainees (adults). It is not directed at children under 13. No behavioral advertising is targeted at minors.
+This app is intended for IFR pilot trainees (adults). It is not directed at children under 13 and does not ask for your age. In France, if you are under 15, your consent must be given together with that of a parent. If you think a child has sent us data, write to us and we will delete it.
 
 ---
 
 ### 10. Changes to This Policy
 
-Any changes will be reflected by updating the date at the top of this document.
+Any changes will be reflected by updating the date at the top of this document. If a new purpose relies on your consent, we will ask for it first.
 
 ---
 
